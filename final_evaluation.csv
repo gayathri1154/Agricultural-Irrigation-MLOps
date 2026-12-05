@@ -1,0 +1,5 @@
+Model,Condition,MAE,RMSE,R2
+V1,normal,488.03,630.83,0.9473
+V1,reduced,1752.89,1945.29,0.6115
+V2,normal,525.94,666.95,0.9411
+V2,reduced,887.76,1050.22,0.8868

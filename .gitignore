@@ -1,0 +1,22 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# MLflow tracking database and artifacts
+mlflow.db
+mlruns/
+
+# Temporary files
+*.log
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Python test cache
+.pytest_cache/
